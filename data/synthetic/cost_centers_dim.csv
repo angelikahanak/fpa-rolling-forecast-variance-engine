@@ -1,0 +1,13 @@
+cost_center_id,cost_center_name,bu_segment,cost_type,owner_role
+CC101,Bankowosc Korporacyjna - Warszawa,Corp,OPEX,Director Corp
+CC102,Bankowosc MSP - Region Centralny,SME,OPEX,Director SME
+CC103,Bankowosc MSP - Region Poludnie,SME,OPEX,Director SME
+CC104,IT Core & Migracje,Tech,OPEX,CIO
+CC105,IT Rozwoj Platform,Tech,CAPEX,CIO
+CC106,Ryzyko Kredytowe,Risk,OPEX,CRO
+CC107,Compliance & AML,Risk,OPEX,CCO
+CC108,Operacje & Rozliczenia,Ops,OPEX,COO
+CC109,Marketing & Acquisition,Growth,OPEX,CMO
+CC110,Dane & Raportowanie BI,Data,OPEX,CDO
+CC111,Nieruchomosci & Biura,Admin,CAPEX,CFO
+CC112,Rezerwy & Projektowe,Corp,OPEX,CFO
